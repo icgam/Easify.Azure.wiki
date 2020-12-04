@@ -1,7 +1,7 @@
 To be able to use the telemetry using ApplicationInsights, install the following package from the NuGet
 
 ```cmd
-dotnet add package Easify.AspNetCore.Telemetry.AppInsights
+dotnet add package Easify.Azure.AspNetCore.AppInsights
 ```
 
 The following section for ApplicationInsights need to be added to appsettings.json
