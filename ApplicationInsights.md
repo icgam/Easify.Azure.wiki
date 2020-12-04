@@ -18,7 +18,19 @@ And finally, in the startup, the following extension will activate
 services.AddTelemetry();
 ```
 
-The Application Insights register the component with Application Name (Coming from the Application section of the configuration) and publish tracing and telemetry information there.
+By default, it configures the ApplicationInsights and register the component with Application Name (Coming from the Application section of the configuration), and publish tracing and telemetry information there.
+It also enables the SQL server trace when the telemetry involves the connection to SQL Server.
+
+### Disabling SQL Tracing
+
+The configure optional parameter can be used to disable the SQL tracing. Here is an example:
+
+```csharp
+services.AddTelemetry(options => 
+{
+    options.DisableSqlInstrumentation();
+});
+```
 
 ## Extensions
 
