@@ -8,7 +8,6 @@ After the successful setup and configuration of the KeyVault and certificate, yo
 
 var builder = new ConfigurationBuilder();
 
-//Act
 builder.AddAzureKeyVault(m =>
 {
 	m.KeyVaultNames = new string[]{};
