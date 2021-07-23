@@ -29,7 +29,7 @@ The extension can be used conditionally to enable the registration per environme
 
 ```csharp
 
-builder.AddAzureKeyVault(**() => false**, m =>
+builder.AddAzureKeyVault(() => FunctionToEnableRegistration(), m =>
             {
 
             });
